@@ -16,5 +16,13 @@
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.4.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nl1072/didlab-solo-hack-nleete.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nl1072/didlab-solo-hack-nleete/issues"
+  },
+  "homepage": "https://github.com/nl1072/didlab-solo-hack-nleete#readme"
 }
